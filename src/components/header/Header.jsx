@@ -67,7 +67,7 @@ export default function Header() {
               {/* CTA Button */}
               <Link
                 href="/#contatos"
-                className="bg-blue-900 text-slate-50 px-6 py-2.5 rounded-full font-bold text-sm uppercase tracking-widest hover:bg-blue-800 hover:shadow-lg hover:shadow-blue-900/20 transition-all duration-300 active:scale-95 mt-4 lg:mt-0"
+                className="bg-blue-900 text-slate-50 px-6 py-2.5 rounded-lg font-bold text-sm uppercase tracking-widest hover:bg-blue-800 hover:shadow-lg hover:shadow-blue-900/20 transition-all duration-300 active:scale-95 mt-4 lg:mt-0"
                 onClick={() => setMenuOpen(false)}
               >
                 Falar com Consultor
