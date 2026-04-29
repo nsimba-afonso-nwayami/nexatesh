@@ -4,7 +4,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-blue-900 text-slate-50 mt-20 relative overflow-hidden">
+    <footer className="bg-blue-900 text-slate-50 relative overflow-hidden">
       {/* Linha de detalhe superior */}
       <div className="absolute top-0 left-0 w-full h-px bg-linear-to-r from-transparent via-indigo-500/50 to-transparent"></div>
 
