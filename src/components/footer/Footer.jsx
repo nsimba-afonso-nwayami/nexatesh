@@ -79,7 +79,7 @@ export default function Footer() {
         {/* Rodapé Final */}
         <div className="border-t border-white/5 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-[11px] text-slate-400 tracking-wide text-center md:text-left">
-            &copy; {currentYear} <span className="text-white font-semibold">NEXATESH PREMIUM</span>. Todos os direitos reservados.
+            &copy; {currentYear} <span className="text-white font-semibold">NEXATESH</span>. Todos os direitos reservados.
           </p>
 
           {/* Redes Sociais */}
