@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination, EffectFade } from "swiper/modules";
 
@@ -14,6 +15,12 @@ import heroBg3 from "@/assets/img/hero3.jpg";
 import Link from "next/link";
 
 export default function Hero() {
+  const [domLoaded, setDomLoaded] = useState(false);
+
+  useEffect(() => {
+    setDomLoaded(true);
+  }, []);
+
   const slides = [
     {
       image: heroBg1,
@@ -34,6 +41,8 @@ export default function Hero() {
         "Reduza riscos fiscais e foque no que realmente importa: o crescimento sustentável da sua empresa.",
     },
   ];
+
+  if (!domLoaded) return <section className="h-screen bg-blue-900" />;
 
   return (
     <section className="relative h-screen w-full overflow-hidden bg-blue-900">
