@@ -11,6 +11,7 @@ export default function Header() {
     { name: "Sobre", href: "/#sobre" },
     { name: "Serviços", href: "/#servicos" },
     { name: "Diferenciais", href: "/#diferenciais" },
+    { name: "Empresas", href: "/#empresas-que-atendemos" },
     { name: "Como Trabalhamos", href: "/#como-trabalhamos" },
     { name: "FAQ", href: "/#perguntas-frequentes" },
   ];
